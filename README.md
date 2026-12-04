@@ -17,6 +17,10 @@
 </p>
 
 
+<p align="center">
+  <img src="assets/showcase/hero-macbook-cafe.jpg" alt="SpeedBar internet speed test dashboard on a MacBook in a cafe, showing 283 Mbps download and 39.8 Mbps upload with session peaks" width="100%">
+</p>
+
 ## See SpeedBar in action
 
 <img src="media/dashboard-live.gif" alt="Live recording of the SpeedBar dashboard. Download and upload rates and session peaks update during a real test." width="740">
