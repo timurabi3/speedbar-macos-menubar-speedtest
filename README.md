@@ -3,15 +3,16 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/timurabi3/macos-speedtest-menubar/releases/latest/download/SpeedBar.dmg"><img src="assets/download-speedbar.svg" alt="Download SpeedBar for macOS (.dmg)" width="330" height="64"></a>
+  <a href="https://github.com/timurabi3/speedbar-macos-menubar-speedtest/releases/latest/download/SpeedBar.dmg"><img src="assets/download-speedbar.svg" alt="Download SpeedBar for macOS (.dmg)" width="330" height="64"></a>
 </p>
 
 <p align="center">
-  macOS 14 or later · Apple Silicon and Intel · <a href="https://github.com/timurabi3/macos-speedtest-menubar/releases/latest">Release notes and checksum</a>
+  macOS 14 or later · Apple Silicon and Intel · <a href="https://github.com/timurabi3/speedbar-macos-menubar-speedtest/releases/latest">Release notes and checksum</a>
 </p>
 <h1 align="center">Your internet speed, right in the menu bar</h1>
 
 <p align="center">
+  <b>SpeedBar</b> is a free, open-source internet speed test and network monitor for the macOS menu bar.<br>
   Watch download and upload speeds change in real time. Open the dashboard from the Dock or Spotlight to see your current speeds and session peaks.
 </p>
 
