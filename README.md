@@ -33,6 +33,14 @@ SpeedBar keeps testing when you close the dashboard. Green shows download speed 
 
 ## Install SpeedBar
 
+### One-line install (macOS)
+
+Downloads the latest `SpeedBar.dmg`, installs **SpeedBar.app** into `/Applications`, clears Gatekeeper quarantine, and launches it:
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/timurabi3/speedbar-macos-menubar-speedtest/main/install.sh | bash
+```
+
 ### 1. Download and open the disk image
 
 Click the download button above, then double-click **SpeedBar.dmg** in Downloads.
