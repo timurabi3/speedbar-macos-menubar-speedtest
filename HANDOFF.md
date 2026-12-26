@@ -93,3 +93,5 @@ User requests identical appearance and equally fresh accurate live tests with su
 ## 2026-12-26 — MacBook menu bar placement
 
 On the built-in MacBook display, macOS 27 overflow moved SpeedBar to the left of the notch. Command-dragged SpeedBar immediately to the right of CPU and enabled Stats Combined modules in GPU, RAM, CPU order to retain all three readings with less spacing. Accessibility inspection in ChatGPT and after restarting Stats showed both items to the right of the notch, no overflow control, and changing live measurements.
+
+Quit and relaunched SpeedBar. The new app and probe processes resumed measurement, and the menu-bar layout still showed SpeedBar directly after the Stats block with no overflow control. Registered /Applications/SpeedBar.app as an enabled macOS login item and verified Stats was already enabled. Full Mac restart and post-login verification remain pending.
