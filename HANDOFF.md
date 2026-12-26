@@ -89,3 +89,7 @@ Release build, signing, real menu actions, fresh probe readings, and running lau
 ## 2026-11-05 — continuous bandwidth investigation
 
 User requests identical appearance and equally fresh accurate live tests with substantially less bandwidth interference. On/off/on five-second en0 samples: 431.66/43.35, 0.38/0.18, 279.45/45.89 Mbps down/up. Probe restored. Code and research findings in `docs/investigations/2026-11-05-continuous-probe-bandwidth.md`. No compatible implementation found; UI and probe code unchanged. Do not equate PHY link rate, available capacity estimates and measured bulk throughput. Requires agreement on a measurement tradeoff before substituting a lower-impact mechanism.
+
+## 2026-12-26 — MacBook menu bar placement
+
+On the built-in MacBook display, macOS 27 overflow moved SpeedBar to the left of the notch. Command-dragged SpeedBar immediately to the right of CPU and enabled Stats Combined modules in GPU, RAM, CPU order to retain all three readings with less spacing. Accessibility inspection in ChatGPT and after restarting Stats showed both items to the right of the notch, no overflow control, and changing live measurements.

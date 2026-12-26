@@ -19,7 +19,8 @@
     "Verified live tick samples: updated_at stayed under about 1.1s old, live D/U changed, sparkline title changed, max numbers persisted.",
     "Captured visual proof: /tmp/speedtest-graph-final2-crop.png, /tmp/speedtest-graph-final2-full.png, /tmp/speedtest-graph-final-recording.mov, /tmp/speedtest-graph-final-recording-end.png.",
     "SpeedBar 6.0.0 published as universal drag-install DMG; public main/tag 843a762; installed app, Dock relaunch, Spotlight index, real measurements and probe lifecycle verified.",
-    "Redesigned public SpeedBar README and release notes with a large DMG button, three installation images, the retained menu-bar clip, and genuine dashboard footage. Website-ready media is on public main c2a4ef4."
+    "Redesigned public SpeedBar README and release notes with a large DMG button, three installation images, the retained menu-bar clip, and genuine dashboard footage. Website-ready media is on public main c2a4ef4.",
+    "On the built-in MacBook display, macOS 27 overflow moved SpeedBar to the left of the notch. Command-dragged SpeedBar immediately to the right of CPU and enabled Stats Combined modules in GPU, RAM, CPU order to retain all three readings with less spacing. Accessibility inspection in ChatGPT and after restarting Stats showed both items to the right of the notch, no overflow control, and changing live measurements."
   ],
   "next": [],
   "openQuestions": [],
@@ -38,6 +39,6 @@
     "https://github.com/timurabi3/macos-speedtest-menubar/releases/tag/v6.0.0"
   ],
   "lastAgent": "codex",
-  "updatedAt": "2026-11-09T20:16:21.848896+00:00",
+  "updatedAt": "2026-12-26T15:40:44+00:00",
   "passCount": 4
 }
